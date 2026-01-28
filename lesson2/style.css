@@ -1,0 +1,70 @@
+.body{
+    background-color: darkblue;
+}
+.img-1{
+    border: 3px solid yellow;
+}
+.img-2{
+    border: 3px solid yellow;
+}
+.main-cards{
+    padding: 2%;
+}
+
+.text-1{
+    color: greenyellow;
+    
+}
+
+.tabl{
+    border: 4px solid yellow;
+    border-collapse: collapse;
+}
+
+.pln{
+    border: 3px solid yellow;
+
+}
+
+
+
+.message-box {
+  width: 100%;
+  margin-top: 25px;
+}
+
+.message-box input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1.5px solid white; 
+  padding: 14px 8px;
+  color: white;
+  font-size: 15px;
+  outline: none;
+  
+}
+
+.message-box input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.texttt{
+    width: 90%;
+}
+.btn {
+    background-color: rgb(219, 234, 12);
+    color: white;
+    width: 250px;
+height: 30px;
+border: none;
+border-radius: 20px;
+
+
+
+}
+
+
+
+
+
